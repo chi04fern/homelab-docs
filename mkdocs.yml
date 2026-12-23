@@ -1,0 +1,122 @@
+site_name: Chirath's Homelab
+site_description: Personal homelab documentation — architecture, security, operations, incidents and runbooks
+site_author: Chirath
+site_url: https://docs.chya43.it/
+repo_url: https://github.com/chi04fern/homelab-docs
+repo_name: chi04fern/homelab-docs
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  icon:
+    logo: material/server
+    repo: fontawesome/brands/github
+  palette:
+    scheme: slate
+    primary: indigo
+    accent: cyan
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.path
+    - navigation.indexes
+    - navigation.instant
+    - navigation.tracking
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+    - content.tabs.link
+    - content.tooltips
+    - announce.dismiss
+
+plugins:
+  - search
+  - tags:
+      tags_file: tags.md
+  - git-revision-date-localized:
+      enable_creation_date: true
+      type: timeago
+  - social
+  - blog:
+      blog_dir: changelog
+      post_date_format: short
+      post_url_format: "{slug}"
+      archive: false
+
+nav:
+  - Home:
+    - index.md
+  - Changelog:
+    - changelog/index.md
+  - Architecture:
+    - architecture/index.md
+    - Overview: architecture/overview.md
+    - Hardware: architecture/hardware.md
+    - Services: architecture/services.md
+    - Networking: architecture/networking.md
+    - Docker Networks: architecture/docker-networks.md
+    - Cloudflare Tunnel: architecture/cloudflare-tunnel.md
+  - Security:
+    - security/index.md
+    - Service Exposure: security/exposure.md
+    - Firewall: security/firewall.md
+    - Authentication: security/authentication.md
+    - Fail2Ban: security/fail2ban.md
+  - Operations:
+    - operations/index.md
+    - Daily Routine: operations/daily-routine.md
+    - Backup Strategy: operations/backups.md
+    - Maintenance Checklist: operations/maintenance.md
+    - Monitoring: operations/monitoring.md
+    - Updates: operations/updates.md
+    - Discord Bots: operations/discord-bots.md
+  - Runbooks:
+    - runbooks/index.md
+    - Docker Health Check: runbooks/docker-health-check.md
+    - Caddy Reload: runbooks/caddy-reload.md
+    - Update Containers: runbooks/update-containers.md
+    - Backup Nextcloud: runbooks/backup-nextcloud.md
+    - Nightly Intel Backup: runbooks/nightly-intel-backup.md
+    - Create WireGuard Client: runbooks/create-wireguard-client.md
+    - Check Disk Usage: runbooks/check-disk-usage.md
+    - Crafty Controller: runbooks/crafty-controller.md
+    - MC Discord Bot: runbooks/mc-discord-bot.md
+  - Incidents:
+    - incidents/index.md
+    - Backlog: incidents/backlog.md
+    - Caddy blocked by Apache: incidents/caddy-apache-port-80.md
+    - Jellyseerr could not reach Jellyfin: incidents/jellyseerr-jellyfin-network.md
+    - WireGuard connected but no internet: incidents/wireguard-no-internet.md
+  - Tags: tags.md
+  - Glossary: glossary.md
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.critic
+  - pymdownx.caret
+  - pymdownx.tilde
+  - tables
+  - attr_list
+  - md_in_html
+  - footnotes
+  - abbr
+  - toc:
+      permalink: true
+      toc_depth: 3

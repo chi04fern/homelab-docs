@@ -1,0 +1,14 @@
+# Build output
+site/
+.cache/
+
+# Backups
+.hermes-backups/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
