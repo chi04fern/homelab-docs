@@ -84,7 +84,6 @@ nav:
     - MC Discord Bot: runbooks/mc-discord-bot.md
   - Incidents:
     - incidents/index.md
-    - Backlog: incidents/backlog.md
     - Caddy blocked by Apache: incidents/caddy-apache-port-80.md
     - Jellyseerr could not reach Jellyfin: incidents/jellyseerr-jellyfin-network.md
     - WireGuard connected but no internet: incidents/wireguard-no-internet.md

@@ -25,7 +25,3 @@ Each incident should show:
 - :material-web-off: [Caddy blocked by Apache on port 80](caddy-apache-port-80.md)
 - :material-movie: [Jellyseerr could not reach Jellyfin](jellyseerr-jellyfin-network.md)
 - :material-wifi-off: [WireGuard connected but no internet](wireguard-no-internet.md)
-
-## Backlog
-
-See the [backlog](backlog.md) for known issues and planned fixes.

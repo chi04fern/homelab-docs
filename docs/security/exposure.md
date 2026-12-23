@@ -12,10 +12,11 @@ How this homelab decides what is allowed to be reachable from the internet, and
 what deliberately is not.
 
 !!! note "What this page does not contain"
-    No endpoint inventory, no hostnames, no container names, no host ports.
-    That information exists — it is maintained in the private copy of these
-    docs — but publishing it would turn a portfolio page into a scan target.
-    The reasoning is public; the map is not. See
+    No real public service hostnames, credentials, or MAC addresses.
+    The complete inventory — exact vhosts, host ports, and internal notes — is
+    maintained in the private copy of these docs, so this public portfolio does
+    not turn into a ready-made target list. The reasoning is public; the map is
+    not. See
     [Not documenting the WAN IP](../architecture/cloudflare-tunnel.md#not-documenting-the-wan-ip).
 
 ## The model

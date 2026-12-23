@@ -122,7 +122,7 @@ Today's incidents will be tomorrow's runbooks.
 
 ---
 
-## At a glance (first week)
+## At a glance (weekly focus)
 
 | Day | Extra focus |
 |---|---|
@@ -132,14 +132,4 @@ Today's incidents will be tomorrow's runbooks.
 | Thu | Minecraft + Discord bot |
 | Fri | DNS/AdGuard + network |
 | Sat | Manual docker prune if needed |
-| Sun | **Rest** — or update a container |
-
-## Independence in 3 levels
-
-1. **Level 1 (now):** run the checks, write down what you don't understand.
-2. **Level 2 (in 2 weeks):** when a check triggers an alarm, open the runbook and try to fix it yourself.
-3. **Level 3 (in 2 months):** you know by heart what every command checks and can explain it to someone else.
-
-> 💡 When a problem wasted your time, open an issue in the
-> [Incidents/Backlog](./../incidents/backlog.md) section: it's how you turn every
-> error into knowledge.
+| Sun | Maintenance window / container updates |

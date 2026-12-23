@@ -65,7 +65,7 @@ This connects well with a junior monitoring/NOC-style role: notice problems, ver
 ## :material-earth: Exposure at a glance
 
 This documentation is public, so it describes the **model** rather than the
-inventory. No endpoint list, no container names, no host ports, no addresses.
+full live inventory. No public service hostnames, credentials, or MAC addresses.
 
 | Tier | Reachability | What belongs here |
 |---|---|---|
@@ -78,8 +78,8 @@ Every public service enters through a single reverse proxy on `80/443`, so there
 is exactly one place to reason about and one place to log. Admin interfaces are
 never proxied publicly: they are reachable over VPN or LAN only.
 
-The full service inventory — hostnames, container names, host ports, exposure
-per service — lives in the **private** copy of these docs, reachable over
+The complete inventory — real hostnames, host ports, and full per-service
+details — lives in the **private** copy of these docs, reachable over
 WireGuard. That split is deliberate: the reasoning is public, the map is not.
 
 Why: [Not documenting the WAN IP](architecture/cloudflare-tunnel.md#not-documenting-the-wan-ip) ·

@@ -6,7 +6,7 @@ Built with [MkDocs Material](https://squidfunk.github.io/mkdocs-material/) and s
 
 🌐 **Live site**: [docs.chya43.it](https://docs.chya43.it) · 💼 **LinkedIn**: [Chirath Kalutharage](https://www.linkedin.com/in/chirath-kalutharage)
 
-> **Public vs. private split:** this public repository documents the architecture, security reasoning, troubleshooting, and operational procedures. Sensitive details (real service subdomains, host ports, MAC addresses, credentials, and full private inventory) are intentionally kept out and maintained in a separate private repository.
+> **Public vs. private split:** this public repository documents the architecture, security reasoning, troubleshooting, and operational procedures. Sensitive details (real service subdomains, MAC addresses, credentials, and full private inventory) are intentionally kept out and maintained in a separate private repository.
 
 ## 📖 Contents
 
@@ -49,7 +49,7 @@ docs/
 ├── security/       # exposure, firewall, authentication, fail2ban
 ├── operations/     # daily-routine, backups, maintenance, monitoring, updates, discord-bots
 ├── runbooks/       # repeatable operational guides
-├── incidents/      # backlog & published post-mortems
+├── incidents/      # published post-mortems
 ├── changelog/      # infrastructure change log
 └── glossary.md
 ```
